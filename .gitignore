@@ -1,0 +1,6 @@
+.build/
+dist/
+.DS_Store
+.runtime/
+models/
+__pycache__/
